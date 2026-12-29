@@ -2,6 +2,34 @@
   "version": 1,
   "books": [
     {
+      "id": "manman-friends",
+      "title": "慢慢和他的好朋友",
+      "originalTitle": "Manman and His Good Friends",
+      "series": "慢慢的奇妙世界",
+      "description": "慢慢和四个好朋友一起去野餐。豆豆摔倒了，大家会怎么帮忙呢？",
+      "languages": [
+        {
+          "code": "zh",
+          "label": "中文"
+        },
+        {
+          "code": "en",
+          "label": "English"
+        }
+      ],
+      "ageGroup": "4–7",
+      "themes": [
+        "日常生活",
+        "友情"
+      ],
+      "difficulty": "Beginner",
+      "placeholder": "🦥",
+      "bookFile": "books/manman-friends/book.json",
+      "cover": "books/manman-friends/pages/page-06.webp",
+      "pageCount": 6,
+      "edition": 1
+    },
+    {
       "id": "hua-she-tian-zu",
       "title": "画蛇添足",
       "originalTitle": "Drawing legs on a snake",

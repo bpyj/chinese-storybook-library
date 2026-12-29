@@ -1,0 +1,317 @@
+{
+  "version": 1,
+  "edition": 1,
+  "id": "manman-friends",
+  "title": "慢慢和他的好朋友",
+  "subtitle": "Manman and His Good Friends · 慢慢的奇妙世界",
+  "defaultMode": "hanzi-pinyin",
+  "translationMode": "english",
+  "readingModes": [
+    {
+      "id": "hanzi",
+      "label": "汉字",
+      "locale": "zh-CN",
+      "textKey": "hanzi",
+      "speechKey": "hanzi",
+      "vocabIndex": 0
+    },
+    {
+      "id": "pinyin",
+      "label": "拼音",
+      "locale": "zh-CN",
+      "textKey": "pinyin",
+      "speechKey": "hanzi"
+    },
+    {
+      "id": "hanzi-pinyin",
+      "label": "汉字 + 拼音",
+      "locale": "zh-CN",
+      "textKey": "hanzi",
+      "speechKey": "hanzi",
+      "vocabIndex": 0,
+      "annotationKey": "pinyin"
+    },
+    {
+      "id": "english",
+      "label": "English",
+      "locale": "en-US",
+      "textKey": "english",
+      "speechKey": "english"
+    }
+  ],
+  "pages": [
+    {
+      "id": 1,
+      "image": "pages/page-01.webp",
+      "alt": "Manman walking along a sunny woodland path near his treehouse.",
+      "hanzi": "慢慢是一只小树懒。他走得很慢，每天都很开心。",
+      "pinyin": "Mànman shì yì zhī xiǎo shùlǎn. Tā zǒu de hěn màn, měitiān dōu hěn kāixīn.",
+      "english": "Manman is a little sloth. He walks slowly and is happy every day.",
+      "words": [
+        [
+          "树懒",
+          "shùlǎn",
+          "sloth"
+        ],
+        [
+          "走",
+          "zǒu",
+          "walk"
+        ],
+        [
+          "慢",
+          "màn",
+          "slow"
+        ],
+        [
+          "每天",
+          "měitiān",
+          "every day"
+        ],
+        [
+          "开心",
+          "kāixīn",
+          "happy"
+        ]
+      ],
+      "grammar": [
+        {
+          "pattern": "动词 + 得 + 描述",
+          "reading": "dòngcí + de + miáoshù",
+          "excerpt": "他走得很慢。",
+          "meaning": "得 describes how an action is performed.",
+          "example": "小橘跑得很快。",
+          "translation": "Xiao Ju runs very fast."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "image": "pages/page-02.webp",
+      "alt": "Xiao Ju inviting Manman to a picnic.",
+      "hanzi": "小橘跑过来，说：“慢慢，我们去野餐吧！”慢慢笑着说：“好呀！”",
+      "pinyin": "Xiǎo Jú pǎo guòlái, shuō: “Mànman, wǒmen qù yěcān ba!” Mànman xiàozhe shuō: “Hǎo ya!”",
+      "english": "Xiao Ju runs over and says, “Manman, let's go for a picnic!” Manman smiles and says, “Sure!”",
+      "words": [
+        [
+          "跑过来",
+          "pǎo guòlái",
+          "run over"
+        ],
+        [
+          "我们",
+          "wǒmen",
+          "we"
+        ],
+        [
+          "野餐",
+          "yěcān",
+          "picnic"
+        ],
+        [
+          "笑",
+          "xiào",
+          "smile"
+        ]
+      ],
+      "grammar": [
+        {
+          "pattern": "我们……吧！",
+          "reading": "wǒmen… ba",
+          "excerpt": "我们去野餐吧！",
+          "meaning": "Let's do something together.",
+          "example": "我们去公园吧！",
+          "translation": "Let's go to the park!"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "image": "pages/page-03.webp",
+      "alt": "Xiao Xue carrying carrots, Xiao Xiong carrying bread, Doudou carrying apples.",
+      "hanzi": "小雪带来了胡萝卜。小熊带来了面包。豆豆带来了一篮苹果。",
+      "pinyin": "Xiǎo Xuě dàilái le húluóbo. Xiǎo Xióng dàilái le miànbāo. Dòudou dàilái le yì lán píngguǒ.",
+      "english": "Xiao Xue brings carrots. Xiao Xiong brings bread. Doudou brings a basket of apples.",
+      "words": [
+        [
+          "带来了",
+          "dàilái le",
+          "brought"
+        ],
+        [
+          "胡萝卜",
+          "húluóbo",
+          "carrot"
+        ],
+        [
+          "面包",
+          "miànbāo",
+          "bread"
+        ],
+        [
+          "一篮",
+          "yì lán",
+          "a basket of"
+        ],
+        [
+          "苹果",
+          "píngguǒ",
+          "apple"
+        ]
+      ],
+      "grammar": [
+        {
+          "pattern": "……带来了……",
+          "reading": "… dàilái le …",
+          "excerpt": "小雪带来了胡萝卜。",
+          "meaning": "Someone brought something.",
+          "example": "我带来了水。",
+          "translation": "I brought water."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "image": "pages/page-04.webp",
+      "alt": "Doudou sitting beside an overturned basket with scattered apples.",
+      "hanzi": "突然，豆豆摔倒了！苹果滚得到处都是。",
+      "pinyin": "Tūrán, Dòudou shuāidǎo le! Píngguǒ gǔn de dàochù dōu shì.",
+      "english": "Suddenly, Doudou falls over! The apples roll everywhere.",
+      "words": [
+        [
+          "突然",
+          "tūrán",
+          "suddenly"
+        ],
+        [
+          "摔倒",
+          "shuāidǎo",
+          "fall down"
+        ],
+        [
+          "苹果",
+          "píngguǒ",
+          "apple"
+        ],
+        [
+          "滚",
+          "gǔn",
+          "roll"
+        ],
+        [
+          "到处",
+          "dàochù",
+          "everywhere"
+        ]
+      ],
+      "grammar": [
+        {
+          "pattern": "到处都是……",
+          "reading": "dàochù dōu shì…",
+          "excerpt": "苹果滚得到处都是。",
+          "meaning": "Describes something scattered everywhere.",
+          "example": "地上到处都是玩具。",
+          "translation": "There are toys everywhere on the floor."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "image": "pages/page-05.webp",
+      "alt": "The five friends collecting scattered apples together.",
+      "hanzi": "慢慢说：“别着急，我们一起捡苹果。”大家一起帮忙。",
+      "pinyin": "Mànman shuō: “Bié zháojí, wǒmen yìqǐ jiǎn píngguǒ.” Dàjiā yìqǐ bāngmáng.",
+      "english": "Manman says, “Don't worry. Let's pick up the apples together.” Everyone helps.",
+      "words": [
+        [
+          "别着急",
+          "bié zháojí",
+          "don't worry"
+        ],
+        [
+          "一起",
+          "yìqǐ",
+          "together"
+        ],
+        [
+          "捡",
+          "jiǎn",
+          "pick up"
+        ],
+        [
+          "大家",
+          "dàjiā",
+          "everyone"
+        ],
+        [
+          "帮忙",
+          "bāngmáng",
+          "help"
+        ]
+      ],
+      "grammar": [
+        {
+          "pattern": "一起 + 动词",
+          "reading": "yìqǐ + dòngcí",
+          "excerpt": "大家一起帮忙。",
+          "meaning": "Do an action together.",
+          "example": "我们一起玩吧！",
+          "translation": "Let's play together!"
+        },
+        {
+          "pattern": "别 + 动词",
+          "reading": "bié + dòngcí",
+          "excerpt": "别着急",
+          "meaning": "Don't do something.",
+          "example": "别跑！",
+          "translation": "Don't run!"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "image": "pages/page-06.webp",
+      "alt": "All five friends enjoying a picnic under a leafy tree.",
+      "hanzi": "大家坐在大树下，一起吃东西。慢慢说：“有朋友真好！”",
+      "pinyin": "Dàjiā zuò zài dà shù xià, yìqǐ chī dōngxi. Mànman shuō: “Yǒu péngyou zhēn hǎo!”",
+      "english": "Everyone sits under a big tree and eats together. Manman says, “It's wonderful to have friends!”",
+      "words": [
+        [
+          "坐",
+          "zuò",
+          "sit"
+        ],
+        [
+          "大树",
+          "dà shù",
+          "big tree"
+        ],
+        [
+          "一起",
+          "yìqǐ",
+          "together"
+        ],
+        [
+          "吃东西",
+          "chī dōngxi",
+          "eat something"
+        ],
+        [
+          "朋友",
+          "péngyou",
+          "friend"
+        ]
+      ],
+      "grammar": [
+        {
+          "pattern": "在 + 地点",
+          "reading": "zài + dìdiǎn",
+          "excerpt": "大家坐在大树下。",
+          "meaning": "在 introduces the location of an action.",
+          "example": "小熊坐在椅子上。",
+          "translation": "Xiao Xiong sits on a chair."
+        }
+      ]
+    }
+  ]
+}
