@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "books": [
+    {
+      "id": "hua-she-tian-zu",
+      "title": "画蛇添足",
+      "originalTitle": "Drawing legs on a snake",
+      "series": "成语故事",
+      "description": "一个人画好了蛇，却又给蛇画上了脚。发生了什么事呢？",
+      "languages": [
+        {
+          "code": "zh",
+          "label": "中文"
+        },
+        {
+          "code": "en",
+          "label": "English"
+        }
+      ],
+      "ageGroup": "4–7",
+      "themes": [
+        "成语故事",
+        "寓言"
+      ],
+      "difficulty": "Beginner",
+      "placeholder": "🐍",
+      "bookFile": "books/hua-she-tian-zu/book.json",
+      "pageCount": 8,
+      "edition": 1,
+      "status": "Illustrations pending"
+    }
+  ]
+}
