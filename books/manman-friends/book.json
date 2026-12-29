@@ -83,7 +83,10 @@
           "example": "小橘跑得很快。",
           "translation": "Xiao Ju runs very fast."
         }
-      ]
+      ],
+      "audio": {
+        "zh-CN": "audio/page-01.mp3"
+      }
     },
     {
       "id": 2,
@@ -123,7 +126,10 @@
           "example": "我们去公园吧！",
           "translation": "Let's go to the park!"
         }
-      ]
+      ],
+      "audio": {
+        "zh-CN": "audio/page-02.mp3"
+      }
     },
     {
       "id": 3,
@@ -168,7 +174,10 @@
           "example": "我带来了水。",
           "translation": "I brought water."
         }
-      ]
+      ],
+      "audio": {
+        "zh-CN": "audio/page-03.mp3"
+      }
     },
     {
       "id": 4,
@@ -213,7 +222,10 @@
           "example": "地上到处都是玩具。",
           "translation": "There are toys everywhere on the floor."
         }
-      ]
+      ],
+      "audio": {
+        "zh-CN": "audio/page-04.mp3"
+      }
     },
     {
       "id": 5,
@@ -266,7 +278,10 @@
           "example": "别跑！",
           "translation": "Don't run!"
         }
-      ]
+      ],
+      "audio": {
+        "zh-CN": "audio/page-05.mp3"
+      }
     },
     {
       "id": 6,
@@ -311,7 +326,10 @@
           "example": "小熊坐在椅子上。",
           "translation": "Xiao Xiong sits on a chair."
         }
-      ]
+      ],
+      "audio": {
+        "zh-CN": "audio/page-06.mp3"
+      }
     }
   ]
 }
