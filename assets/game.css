@@ -19,3 +19,31 @@
   .choices.picture>.choice{padding:4px;gap:2px;font-size:16px}
   .choices.picture>.choice img{max-height:15dvh}
 }
+
+/* Use the screen rather than a fixed thumbnail height for picture quizzes. */
+@media (orientation:landscape), (min-width:650px){
+  .game-shell{max-width:1440px}
+  .game-area:has(.choices.picture){max-width:1240px;justify-content:safe center}
+  .choices.picture{flex:0 1 auto;min-height:0;grid-auto-rows:minmax(0,1fr)}
+  .choices.picture>.choice{min-height:0;padding:6px;gap:4px;font-size:clamp(16px,2.6vw,24px)}
+  .choices.picture>.choice img{width:100%;height:auto;min-height:0;flex:0 1 auto;aspect-ratio:3 / 2;max-height:42dvh;object-fit:contain;border-radius:9px}
+  .choices.picture>.choice>span{flex:none}
+}
+@media (orientation:landscape){
+  .choices.picture{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .choices.picture:has(>.choice:nth-child(4)){grid-template-columns:repeat(4,minmax(0,1fr))}
+  .choices.picture:not(:has(>.choice:nth-child(3))){grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (orientation:landscape) and (max-height:520px){
+  .game-area:has(.choices.picture){gap:5px;padding:5px 14px}
+  .choices.picture>.choice{padding:4px 5px;font-size:16px}
+  .choices.picture>.choice img{max-height:clamp(66px,calc(100dvh - 185px),300px)}
+  .dock button{min-height:40px}
+}
+@media (orientation:portrait) and (min-width:650px){
+  .game-area:has(.choices.picture){max-width:980px}
+  .choices.picture{grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+  .choices.picture>.choice{grid-column:span 2}
+  .choices.picture>.choice:last-child:nth-child(odd){grid-column:2 / span 2}
+  .choices.picture>.choice img{max-height:min(28dvh,300px)}
+}
