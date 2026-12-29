@@ -331,5 +331,132 @@
         "zh-CN": "audio/page-06.mp3"
       }
     }
-  ]
+  ],
+  "game": {
+    "version": 1,
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "慢慢是什么动物？",
+        "pinyin": "Mànman shì shénme dòngwù?",
+        "english": "What kind of animal is Manman?",
+        "options": [
+          {
+            "label": "小猫",
+            "icon": "🐱"
+          },
+          {
+            "label": "树懒",
+            "icon": "🦥"
+          },
+          {
+            "label": "小兔",
+            "icon": "🐰"
+          }
+        ],
+        "answer": 1,
+        "explanation": "慢慢是一只小树懒。",
+        "explanationEnglish": "Manman is a little sloth."
+      },
+      {
+        "type": "choice",
+        "prompt": "谁带来了一篮苹果？",
+        "pinyin": "Shéi dàilái le yì lán píngguǒ?",
+        "english": "Who brought a basket of apples?",
+        "options": [
+          {
+            "label": "小橘",
+            "icon": "🐱"
+          },
+          {
+            "label": "小雪",
+            "icon": "🐰"
+          },
+          {
+            "label": "小熊",
+            "icon": "🐻"
+          },
+          {
+            "label": "豆豆",
+            "icon": "🐤"
+          }
+        ],
+        "answer": 3,
+        "explanation": "豆豆带来了一篮苹果。",
+        "explanationEnglish": "Doudou brought a basket of apples."
+      },
+      {
+        "type": "choice",
+        "prompt": "小雪带来了什么？",
+        "pinyin": "Xiǎo Xuě dàilái le shénme?",
+        "english": "What did Xiao Xue bring?",
+        "options": [
+          {
+            "label": "胡萝卜",
+            "icon": "🥕"
+          },
+          {
+            "label": "面包",
+            "icon": "🍞"
+          },
+          {
+            "label": "苹果",
+            "icon": "🍎"
+          }
+        ],
+        "answer": 0,
+        "explanation": "小雪带来了胡萝卜。",
+        "explanationEnglish": "Xiao Xue brought carrots."
+      },
+      {
+        "type": "picture",
+        "prompt": "哪一张图是豆豆摔倒了？",
+        "pinyin": "Nǎ yì zhāng tú shì Dòudou shuāidǎo le?",
+        "english": "Which picture shows Doudou falling over?",
+        "options": [
+          {
+            "label": "图一",
+            "image": "pages/page-03.webp",
+            "alt": "The three friends carrying food."
+          },
+          {
+            "label": "图二",
+            "image": "pages/page-06.webp",
+            "alt": "The five friends eating a picnic."
+          },
+          {
+            "label": "图三",
+            "image": "pages/page-04.webp",
+            "alt": "Doudou with a fallen basket and scattered apples."
+          }
+        ],
+        "answer": 2,
+        "explanation": "豆豆摔倒了，苹果滚得到处都是。",
+        "explanationEnglish": "Doudou fell over and the apples rolled everywhere."
+      },
+      {
+        "type": "choice",
+        "prompt": "豆豆摔倒了，大家应该怎么做？",
+        "pinyin": "Dòudou shuāidǎo le, dàjiā yīnggāi zěnme zuò?",
+        "english": "Doudou has fallen. What should the friends do?",
+        "options": [
+          {
+            "label": "跑开",
+            "icon": "🏃"
+          },
+          {
+            "label": "一起帮忙",
+            "icon": "🤝"
+          },
+          {
+            "label": "笑他",
+            "icon": "😆"
+          }
+        ],
+        "answer": 1,
+        "explanation": "好朋友要互相帮助！",
+        "explanationEnglish": "Good friends help each other!"
+      }
+    ]
+  }
 }

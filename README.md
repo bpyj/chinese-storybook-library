@@ -14,5 +14,8 @@ Serve the repository root over HTTP (e.g. `python3 -m http.server 8000`) and ope
 - Increase edition if page order changes. Progress and favourites are stored per browser.
 - Story text is editable independently of the interface. Prototype 画蛇添足 is a simplified retelling of the traditional tale; the historical wine prize is retained.
 
+## Add a game (optional)
+Add a `game` object to a book JSON with `version` and a `questions` array. The reader offers 游戏时间 after the final page. Each question needs `prompt`, `options` (two to four objects with `label` and optional `icon` or `image` + `alt`), zero-based `answer`, and `explanation`. Optional `pinyin`, `english`, and `explanationEnglish` support hints. Use `type: "picture"` for picture cards or `type: "choice"` for text/icon cards. Images resolve relative to the book JSON. Question narration uses the device Mandarin voice; completion stars save locally per book and game version. See `books/manman-friends/book.json` for the working example.
+
 ## GitHub Pages
 In Settings → Pages select Deploy from a branch → main → / (root), then save. No custom domain or build system is required. GitHub Pages may take a few minutes to publish.
