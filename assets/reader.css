@@ -101,3 +101,9 @@ main>header #count{font-size:12px;white-space:nowrap}
 @media(min-width:700px){.grammar-sheet{max-height:min(85dvh,850px)}.grammar-content{padding-inline:22px}}
 
 [hidden]{display:none!important}.pinyin-line{font:500 clamp(15px,3.7vw,22px)/1.5 system-ui,sans-serif;color:#7b5b43;margin:2px 0 5px;overflow-wrap:anywhere}.art-placeholder{height:100%;width:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;background:#f6e8cd;border-radius:12px;min-height:0;overflow:hidden}.art-placeholder span{font-size:clamp(50px,17dvh,140px);line-height:1}.art-placeholder small{font-size:11px;color:var(--muted)}.tabs button{white-space:normal}.tabs button.active{color:var(--green)}.word:hover,.word.chosen{background:#f3dfc0;color:var(--green)}.back-link{font-family:system-ui,sans-serif}
+
+/* Compact restart control, reusing the existing page counter space. */
+.reader-dock .nav .first-page{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:44px;padding:3px 8px;white-space:nowrap;color:var(--green);line-height:1.15;background:#fffdf8}
+.reader-dock .nav .first-page .first-label{font-size:12px;font-weight:700;color:inherit}
+.reader-dock .nav .first-page #dots{font-size:10px;font-weight:400;color:var(--muted)}
+.reader-dock .nav .first-page:disabled{opacity:1;color:var(--muted);background:transparent;border-color:transparent}
