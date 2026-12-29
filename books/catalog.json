@@ -31,10 +31,10 @@
     },
     {
       "id": "hua-she-tian-zu",
-      "title": "画蛇添足",
-      "originalTitle": "Drawing legs on a snake",
-      "series": "成语故事",
-      "description": "一个人画好了蛇，却又给蛇画上了脚。发生了什么事呢？",
+      "title": "小橘画蛇（画蛇添足）",
+      "originalTitle": "Xiao Ju Draws a Snake",
+      "series": "慢慢的奇妙世界 · 成语故事",
+      "description": "小橘第一个画好蛇，却又给它添上了四只脚。慢慢和朋友们一起学习画蛇添足的道理。",
       "languages": [
         {
           "code": "zh",
@@ -48,14 +48,15 @@
       "ageGroup": "4–7",
       "themes": [
         "成语故事",
+        "画蛇添足",
         "寓言"
       ],
       "difficulty": "Beginner",
       "placeholder": "🐍",
       "bookFile": "books/hua-she-tian-zu/book.json",
-      "pageCount": 8,
-      "edition": 1,
-      "status": "Illustrations pending"
+      "pageCount": 6,
+      "edition": 2,
+      "cover": "books/hua-she-tian-zu/pages/page-03.webp"
     }
   ]
 }

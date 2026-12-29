@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "edition": 1,
+  "edition": 2,
   "id": "hua-she-tian-zu",
-  "title": "画蛇添足",
-  "subtitle": "Drawing legs on a snake · 成语故事",
+  "title": "小橘画蛇",
+  "subtitle": "Xiao Ju Draws a Snake · 画蛇添足",
   "defaultMode": "hanzi-pinyin",
   "translationMode": "english",
   "readingModes": [
@@ -42,81 +42,56 @@
   "pages": [
     {
       "id": 1,
-      "placeholder": "🍶",
-      "alt": "Illustration pending — page 1",
-      "hanzi": "一群人得到了一壶酒。可是，酒不够大家喝。",
-      "pinyin": "Yì qún rén dédào le yì hú jiǔ. Kěshì, jiǔ bú gòu dàjiā hē.",
-      "english": "A group of people received a jug of wine, but there wasn't enough for everyone.",
+      "image": "pages/page-01.webp",
+      "alt": "The five friends drawing with crayons under a tree.",
+      "hanzi": "一天，慢慢和朋友们在大树下画画。小熊说：“我们来比赛画蛇吧！”",
+      "pinyin": "Yì tiān, Mànman hé péngyoumen zài dà shù xià huàhuà. Xiǎo Xióng shuō: “Wǒmen lái bǐsài huà shé ba!”",
+      "english": "One day, Manman and his friends are drawing under a big tree. Xiao Xiong says, “Let's have a snake-drawing contest!”",
       "words": [
         [
-          "一群",
-          "yì qún",
-          "a group of"
+          "朋友们",
+          "péngyoumen",
+          "friends"
         ],
         [
-          "一壶酒",
-          "yì hú jiǔ",
-          "a jug of wine"
+          "大树下",
+          "dà shù xià",
+          "under the big tree"
         ],
         [
-          "不够",
-          "bú gòu",
-          "not enough"
+          "画画",
+          "huàhuà",
+          "draw pictures"
+        ],
+        [
+          "比赛",
+          "bǐsài",
+          "competition"
+        ],
+        [
+          "蛇",
+          "shé",
+          "snake"
         ]
       ],
       "grammar": [
         {
-          "pattern": "可是",
-          "reading": "kěshì",
-          "excerpt": "可是，酒不够大家喝。",
-          "meaning": "But; introduces a contrast.",
-          "example": "我想出去，可是下雨了。",
-          "translation": "I want to go out, but it's raining."
+          "pattern": "我们来……吧",
+          "reading": "wǒmen lái… ba",
+          "excerpt": "我们来比赛画蛇吧！",
+          "meaning": "Let's do something together.",
+          "example": "我们来画画吧！",
+          "translation": "Let's draw together!"
         }
       ]
     },
     {
       "id": 2,
-      "placeholder": "🐍",
-      "alt": "Illustration pending — page 2",
-      "hanzi": "大家说：“谁先画好一条蛇，谁就能喝酒！”",
-      "pinyin": "Dàjiā shuō: “Shéi xiān huà hǎo yì tiáo shé, shéi jiù néng hē jiǔ!”",
-      "english": "Everyone said, “Whoever finishes drawing a snake first can drink the wine!”",
-      "words": [
-        [
-          "大家",
-          "dàjiā",
-          "everyone"
-        ],
-        [
-          "画好",
-          "huà hǎo",
-          "finish drawing"
-        ],
-        [
-          "一条蛇",
-          "yì tiáo shé",
-          "a snake"
-        ]
-      ],
-      "grammar": [
-        {
-          "pattern": "谁……谁就……",
-          "reading": "shéi… shéi jiù…",
-          "excerpt": "谁先画好一条蛇，谁就能喝酒！",
-          "meaning": "Whoever meets the first condition gets the result.",
-          "example": "谁先到，谁就先玩。",
-          "translation": "Whoever arrives first gets to play first."
-        }
-      ]
-    },
-    {
-      "id": 3,
-      "placeholder": "✍️",
-      "alt": "Illustration pending — page 3",
-      "hanzi": "一个人画得很快。他第一个画好了蛇。",
-      "pinyin": "Yí ge rén huà de hěn kuài. Tā dì yí ge huà hǎo le shé.",
-      "english": "One person drew very quickly. He was the first to finish his snake.",
+      "image": "pages/page-02.webp",
+      "alt": "Xiao Ju holding up a completed drawing of a snake without legs.",
+      "hanzi": "小橘画得很快。不一会儿，他就画好了一条弯弯的小蛇。小橘开心地说：“我画完啦！”",
+      "pinyin": "Xiǎo Jú huà de hěn kuài. Bù yíhuìr, tā jiù huà hǎo le yì tiáo wānwān de xiǎo shé. Xiǎo Jú kāixīn de shuō: “Wǒ huà wán la!”",
+      "english": "Xiao Ju draws very quickly. Before long, he has drawn a little curvy snake. He says happily, “I'm finished!”",
       "words": [
         [
           "很快",
@@ -124,13 +99,23 @@
           "very fast"
         ],
         [
-          "第一个",
-          "dì yí ge",
-          "the first"
+          "不一会儿",
+          "bù yíhuìr",
+          "before long"
         ],
         [
           "画好",
           "huà hǎo",
+          "finish drawing"
+        ],
+        [
+          "弯弯的",
+          "wānwān de",
+          "curvy"
+        ],
+        [
+          "画完",
+          "huà wán",
           "finish drawing"
         ]
       ],
@@ -138,95 +123,81 @@
         {
           "pattern": "动词 + 得 + 描述",
           "reading": "dòngcí + de + miáoshù",
-          "excerpt": "画得很快",
-          "meaning": "得 links an action to a description of how it is done.",
-          "example": "他跑得很快。",
-          "translation": "He runs very fast."
+          "excerpt": "小橘画得很快。",
+          "meaning": "得 describes how an action is performed.",
+          "example": "慢慢走得很慢。",
+          "translation": "Manman walks very slowly."
         }
-      ]
+      ],
+      "audio": {
+        "zh-CN": "audio/page-02.mp3"
+      }
+    },
+    {
+      "id": 3,
+      "image": "pages/page-03.webp",
+      "alt": "Xiao Ju adding four little feet to the drawn snake while Manman watches.",
+      "hanzi": "小橘看了看自己的画。“我的蛇还可以更漂亮！”于是，他给小蛇画上了四只脚。",
+      "pinyin": "Xiǎo Jú kàn le kan zìjǐ de huà. “Wǒ de shé hái kěyǐ gèng piàoliang!” Yúshì, tā gěi xiǎo shé huà shàng le sì zhī jiǎo.",
+      "english": "Xiao Ju looks at his drawing. “My snake could be even prettier!” So he draws four little feet on it.",
+      "words": [
+        [
+          "自己的",
+          "zìjǐ de",
+          "one's own"
+        ],
+        [
+          "还可以",
+          "hái kěyǐ",
+          "can still"
+        ],
+        [
+          "更漂亮",
+          "gèng piàoliang",
+          "even prettier"
+        ],
+        [
+          "于是",
+          "yúshì",
+          "so; then"
+        ],
+        [
+          "四只脚",
+          "sì zhī jiǎo",
+          "four feet"
+        ]
+      ],
+      "grammar": [
+        {
+          "pattern": "更 + 形容词",
+          "reading": "gèng + xíngróngcí",
+          "excerpt": "我的蛇还可以更漂亮！",
+          "meaning": "更 means even more before an adjective.",
+          "example": "这个苹果更大。",
+          "translation": "This apple is bigger."
+        }
+      ],
+      "audio": {
+        "zh-CN": "audio/page-03.mp3"
+      }
     },
     {
       "id": 4,
-      "placeholder": "🤔",
-      "alt": "Illustration pending — page 4",
-      "hanzi": "他得意地说：“我还有时间，可以给蛇画上脚！”",
-      "pinyin": "Tā déyì de shuō: “Wǒ hái yǒu shíjiān, kěyǐ gěi shé huà shàng jiǎo!”",
-      "english": "He said proudly, “I still have time. I can draw some feet on my snake!”",
+      "image": "pages/page-04.webp",
+      "alt": "Doudou laughing kindly while Xiao Ju looks surprised at his drawing.",
+      "hanzi": "豆豆看见了，哈哈大笑。“小橘，蛇没有脚呀！”小橘低头一看，愣住了。",
+      "pinyin": "Dòudou kànjiàn le, hāhā dàxiào. “Xiǎo Jú, shé méiyǒu jiǎo ya!” Xiǎo Jú dītóu yí kàn, lèng zhù le.",
+      "english": "Doudou sees it and laughs. “Xiao Ju, snakes don't have feet!” Xiao Ju looks down and freezes in surprise.",
       "words": [
         [
-          "得意",
-          "déyì",
-          "proud of oneself"
+          "看见",
+          "kànjiàn",
+          "see"
         ],
         [
-          "时间",
-          "shíjiān",
-          "time"
-        ],
-        [
-          "脚",
-          "jiǎo",
-          "feet"
-        ]
-      ],
-      "grammar": [
-        {
-          "pattern": "还 + 有",
-          "reading": "hái + yǒu",
-          "excerpt": "我还有时间",
-          "meaning": "There is still something left.",
-          "example": "我还有一本书。",
-          "translation": "I still have a book."
-        }
-      ]
-    },
-    {
-      "id": 5,
-      "placeholder": "🖌️",
-      "alt": "Illustration pending — page 5",
-      "hanzi": "他给蛇画脚的时候，另一个人也画好了蛇。",
-      "pinyin": "Tā gěi shé huà jiǎo de shíhou, lìng yí ge rén yě huà hǎo le shé.",
-      "english": "While he was drawing feet on his snake, another person finished drawing a snake too.",
-      "words": [
-        [
-          "时候",
-          "shíhou",
-          "time; when"
-        ],
-        [
-          "另一个人",
-          "lìng yí ge rén",
-          "another person"
-        ],
-        [
-          "也",
-          "yě",
-          "also"
-        ]
-      ],
-      "grammar": [
-        {
-          "pattern": "……的时候",
-          "reading": "… de shíhou",
-          "excerpt": "他给蛇画脚的时候",
-          "meaning": "When or while something happens.",
-          "example": "我吃饭的时候，妈妈在看书。",
-          "translation": "While I eat, Mum is reading."
-        }
-      ]
-    },
-    {
-      "id": 6,
-      "placeholder": "🙅",
-      "alt": "Illustration pending — page 6",
-      "hanzi": "那个人说：“蛇本来就没有脚。你画的不是蛇！”",
-      "pinyin": "Nà ge rén shuō: “Shé běnlái jiù méiyǒu jiǎo. Nǐ huà de bú shì shé!”",
-      "english": "The other person said, “Snakes don't have feet. What you drew isn't a snake!”",
-      "words": [
-        [
-          "本来",
-          "běnlái",
-          "originally; by nature"
+          "哈哈大笑",
+          "hāhā dàxiào",
+          "laugh out loud"
         ],
         [
           "没有",
@@ -234,69 +205,47 @@
           "do not have"
         ],
         [
-          "不是",
-          "bú shì",
-          "is not"
+          "低头",
+          "dītóu",
+          "lower one's head"
+        ],
+        [
+          "愣住",
+          "lèng zhù",
+          "freeze in surprise"
         ]
       ],
       "grammar": [
         {
-          "pattern": "本来就……",
-          "reading": "běnlái jiù…",
-          "excerpt": "蛇本来就没有脚。",
-          "meaning": "Emphasises how things are naturally or originally.",
-          "example": "这本来就是我的书。",
-          "translation": "This was my book to begin with."
+          "pattern": "没有 + 名词",
+          "reading": "méiyǒu + míngcí",
+          "excerpt": "蛇没有脚呀！",
+          "meaning": "没有 means not having something.",
+          "example": "鱼没有脚。",
+          "translation": "Fish have no feet."
         }
-      ]
-    },
-    {
-      "id": 7,
-      "placeholder": "🏆",
-      "alt": "Illustration pending — page 7",
-      "hanzi": "最后，另一个人赢了。先画好蛇的人却没有得到酒。",
-      "pinyin": "Zuìhòu, lìng yí ge rén yíng le. Xiān huà hǎo shé de rén què méiyǒu dédào jiǔ.",
-      "english": "In the end, the other person won. The first person to finish got no wine.",
-      "words": [
-        [
-          "最后",
-          "zuìhòu",
-          "in the end"
-        ],
-        [
-          "赢了",
-          "yíng le",
-          "won"
-        ],
-        [
-          "却",
-          "què",
-          "yet; however"
-        ]
       ],
-      "grammar": [
-        {
-          "pattern": "却",
-          "reading": "què",
-          "excerpt": "却没有得到酒",
-          "meaning": "Shows a result that contrasts with what is expected.",
-          "example": "他很累，却还在学习。",
-          "translation": "He is tired, yet he is still studying."
-        }
-      ]
+      "audio": {
+        "zh-CN": "audio/page-04.mp3"
+      }
     },
     {
-      "id": 8,
-      "placeholder": "💡",
-      "alt": "Illustration pending — page 8",
-      "hanzi": "这就是画蛇添足。事情已经做好了，就不要再加上不需要的东西。",
-      "pinyin": "Zhè jiù shì huà shé tiān zú. Shìqing yǐjīng zuò hǎo le, jiù bú yào zài jiā shàng bù xūyào de dōngxi.",
-      "english": "This is drawing legs on a snake. When something is already done well, don't add things it doesn't need.",
+      "id": 5,
+      "image": "pages/page-05.webp",
+      "alt": "Manman gently comforts Xiao Ju while the friends gather around.",
+      "hanzi": "慢慢轻轻地说：“你本来已经画得很好了，为什么还要加脚呢？”小橘不好意思地挠了挠头。",
+      "pinyin": "Mànman qīngqīng de shuō: “Nǐ běnlái yǐjīng huà de hěn hǎo le, wèishénme hái yào jiā jiǎo ne?” Xiǎo Jú bù hǎoyìsi de náo le náo tóu.",
+      "english": "Manman says gently, “You had already drawn it so well. Why did you need to add feet?” Xiao Ju scratches his head sheepishly.",
       "words": [
         [
-          "画蛇添足",
-          "huà shé tiān zú",
-          "to spoil something by adding unnecessary extras"
+          "轻轻地",
+          "qīngqīng de",
+          "gently"
+        ],
+        [
+          "本来",
+          "běnlái",
+          "originally"
         ],
         [
           "已经",
@@ -304,21 +253,212 @@
           "already"
         ],
         [
-          "不需要",
-          "bù xūyào",
-          "unnecessary; not needed"
+          "为什么",
+          "wèishénme",
+          "why"
+        ],
+        [
+          "不好意思",
+          "bù hǎoyìsi",
+          "embarrassed"
         ]
       ],
       "grammar": [
         {
           "pattern": "已经……了",
           "reading": "yǐjīng… le",
-          "excerpt": "事情已经做好了",
-          "meaning": "Indicates something has already been completed.",
+          "excerpt": "你本来已经画得很好了。",
+          "meaning": "Indicates something has already happened or been completed.",
           "example": "我已经吃完饭了。",
           "translation": "I've already finished eating."
         }
-      ]
+      ],
+      "audio": {
+        "zh-CN": "audio/page-05.mp3"
+      }
+    },
+    {
+      "id": 6,
+      "image": "pages/page-06.webp",
+      "alt": "Xiao Ju proudly showing his new legless snake drawing; the friends celebrate.",
+      "hanzi": "小橘重新画了一条小蛇。这一次，他没有再给蛇加脚。慢慢笑着说：“这就对啦！”",
+      "pinyin": "Xiǎo Jú chóngxīn huà le yì tiáo xiǎo shé. Zhè yí cì, tā méiyǒu zài gěi shé jiā jiǎo. Mànman xiàozhe shuō: “Zhè jiù duì la!”",
+      "english": "Xiao Ju draws a little snake again. This time, he doesn't add feet. Manman smiles and says, “That's right!”",
+      "words": [
+        [
+          "重新",
+          "chóngxīn",
+          "again; start over"
+        ],
+        [
+          "这一次",
+          "zhè yí cì",
+          "this time"
+        ],
+        [
+          "没有再",
+          "méiyǒu zài",
+          "did not do again"
+        ],
+        [
+          "笑着",
+          "xiàozhe",
+          "smiling"
+        ],
+        [
+          "对",
+          "duì",
+          "correct"
+        ]
+      ],
+      "grammar": [
+        {
+          "pattern": "没有再 + 动词",
+          "reading": "méiyǒu zài + dòngcí",
+          "excerpt": "他没有再给蛇加脚。",
+          "meaning": "Describes not doing something again.",
+          "example": "我没有再忘记。",
+          "translation": "I didn't forget again."
+        }
+      ],
+      "audio": {
+        "zh-CN": "audio/page-06.mp3"
+      }
     }
-  ]
+  ],
+  "idiom": {
+    "title": "画蛇添足",
+    "pinyin": "huà shé tiān zú",
+    "meaning": "本来已经做好了一件事，却又做了多余的事，反而把事情弄糟。",
+    "english": "Spoiling something by adding unnecessary extras.",
+    "example": "一张画已经很漂亮了，再乱加颜色，反而可能变得不好看。",
+    "origin": "古时候，有几个人比赛画蛇。一个人先画完了，却又给蛇添上脚，结果输掉了比赛。",
+    "pictures": [
+      {
+        "image": "pages/page-02.webp",
+        "alt": "A finished snake drawing without legs",
+        "label": "画好了"
+      },
+      {
+        "image": "pages/page-03.webp",
+        "alt": "A snake drawing with unnecessary feet",
+        "label": "画蛇添足"
+      }
+    ]
+  },
+  "game": {
+    "version": 1,
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "谁最先画好小蛇？",
+        "pinyin": "Shéi zuì xiān huà hǎo xiǎo shé?",
+        "english": "Who finished the snake first?",
+        "options": [
+          {
+            "label": "慢慢",
+            "icon": "🦥"
+          },
+          {
+            "label": "小橘",
+            "icon": "🐱"
+          },
+          {
+            "label": "豆豆",
+            "icon": "🐥"
+          }
+        ],
+        "answer": 1,
+        "explanation": "小橘最先画好小蛇。",
+        "explanationEnglish": "Xiao Ju finished first."
+      },
+      {
+        "type": "choice",
+        "prompt": "小橘给蛇画了什么？",
+        "pinyin": "Xiǎo Jú gěi shé huà le shénme?",
+        "english": "What did Xiao Ju add to the snake?",
+        "options": [
+          {
+            "label": "四只脚",
+            "icon": "🐾"
+          },
+          {
+            "label": "帽子",
+            "icon": "🧢"
+          },
+          {
+            "label": "翅膀",
+            "icon": "🪽"
+          }
+        ],
+        "answer": 0,
+        "explanation": "他给蛇画上了四只脚。",
+        "explanationEnglish": "He added four feet."
+      },
+      {
+        "type": "choice",
+        "prompt": "真正的蛇有脚吗？",
+        "pinyin": "Zhēnzhèng de shé yǒu jiǎo ma?",
+        "english": "Do real snakes have feet?",
+        "options": [
+          {
+            "label": "有",
+            "icon": "✓"
+          },
+          {
+            "label": "没有",
+            "icon": "✗"
+          }
+        ],
+        "answer": 1,
+        "explanation": "蛇没有脚。",
+        "explanationEnglish": "Snakes have no feet."
+      },
+      {
+        "type": "picture",
+        "prompt": "哪一张图是画蛇添足？",
+        "pinyin": "Nǎ yì zhāng tú shì huà shé tiān zú?",
+        "english": "Which picture shows drawing feet on a snake?",
+        "options": [
+          {
+            "label": "图一",
+            "image": "pages/page-02.webp",
+            "alt": "Xiao Ju holding a legless snake drawing"
+          },
+          {
+            "label": "图二",
+            "image": "pages/page-03.webp",
+            "alt": "Xiao Ju adding feet to a snake drawing"
+          },
+          {
+            "label": "图三",
+            "image": "pages/page-06.webp",
+            "alt": "The friends celebrating the new snake drawing"
+          }
+        ],
+        "answer": 1,
+        "explanation": "小橘给蛇加上了多余的脚。",
+        "explanationEnglish": "He added unnecessary feet to the snake."
+      },
+      {
+        "type": "choice",
+        "prompt": "事情已经做好了，还要乱加东西吗？",
+        "pinyin": "Shìqing yǐjīng zuò hǎo le, hái yào luàn jiā dōngxi ma?",
+        "english": "Should we keep adding things when something is already done well?",
+        "options": [
+          {
+            "label": "还要加",
+            "icon": "➕"
+          },
+          {
+            "label": "不需要",
+            "icon": "✓"
+          }
+        ],
+        "answer": 1,
+        "explanation": "做好了就不要再做多余的事。",
+        "explanationEnglish": "Don't add unnecessary extras when something is already done well."
+      }
+    ]
+  }
 }
