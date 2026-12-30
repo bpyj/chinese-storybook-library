@@ -17,3 +17,6 @@ main{max-width:1080px;margin:0 auto;padding:30px 22px 48px}.intro h1{font:700 cl
 
 .cover{container-type:inline-size}.cover-title{top:7%;left:58px;right:58px;align-items:center;text-align:center}.cover-title-main{font-size:clamp(17px,7.1cqw,28px);font-weight:800;line-height:1.15}.cover-title-sub{font-size:clamp(10px,3.6cqw,14px)}
 @media(max-width:350px){.cover-title{left:48px;right:48px}.cover-title-main{font-size:clamp(16px,6.7cqw,23px)}}
+
+.print-book{display:flex;align-items:center;justify-content:center;min-height:44px;margin-top:8px;padding:8px 12px;border:1.5px solid #d9ceb7;border-radius:12px;background:#fffcf5;color:#6b4634;text-decoration:none;font-weight:650;text-align:center;box-sizing:border-box}.print-book:hover,.print-book:focus-visible{background:#eee8d7;border-color:#9b775a}.print-book:focus-visible{outline:2px solid #9b775a;outline-offset:2px}
+

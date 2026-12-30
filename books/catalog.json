@@ -29,7 +29,8 @@
       "pageCount": 6,
       "edition": 1,
       "coverTitle": "慢慢和他的好朋友",
-      "coverSubtitle": "慢慢的奇妙世界"
+      "coverSubtitle": "慢慢的奇妙世界",
+      "printPdf": "books/manman-friends/mini-book.pdf"
     },
     {
       "id": "hua-she-tian-zu",
@@ -60,7 +61,9 @@
       "edition": 2,
       "cover": "books/hua-she-tian-zu/cover.webp",
       "coverTitle": "小橘画蛇",
-      "coverSubtitle": "画蛇添足"
+      "coverSubtitle": "画蛇添足",
+      "printPdf": "books/hua-she-tian-zu/mini-book.pdf"
     }
   ]
 }
+
