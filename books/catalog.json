@@ -25,9 +25,11 @@
       "difficulty": "Beginner",
       "placeholder": "🦥",
       "bookFile": "books/manman-friends/book.json",
-      "cover": "books/manman-friends/pages/page-06.webp",
+      "cover": "books/manman-friends/cover.webp",
       "pageCount": 6,
-      "edition": 1
+      "edition": 1,
+      "coverTitle": "慢慢和他的好朋友",
+      "coverSubtitle": "慢慢的奇妙世界"
     },
     {
       "id": "hua-she-tian-zu",
@@ -56,7 +58,9 @@
       "bookFile": "books/hua-she-tian-zu/book.json",
       "pageCount": 6,
       "edition": 2,
-      "cover": "books/hua-she-tian-zu/pages/page-03.webp"
+      "cover": "books/hua-she-tian-zu/cover.webp",
+      "coverTitle": "小橘画蛇",
+      "coverSubtitle": "画蛇添足"
     }
   ]
 }
