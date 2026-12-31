@@ -9,6 +9,8 @@ from PIL import Image
 from build_minibook import ROOT, W, H, PW, PH, M, FONT, page, put, paragraph
 
 BLACK=(.12,.12,.12)
+GREEN=(.30,.40,.25)
+TERRACOTTA=(.60,.25,.16)
 GRAY=(.38,.38,.38)
 LINE=(.65,.65,.65)
 PALE=(.72,.72,.72)
@@ -28,7 +30,7 @@ def circle(p,x,y,r=4,fill=None):
 
 def photo(p,source,x,y,w,h):
     with Image.open(source) as im:
-        im=im.convert("L")
+        im=im.convert("RGB")
         im.thumbnail((600,600),Image.Resampling.LANCZOS)
         buf=io.BytesIO()
         im.save(buf,"JPEG",quality=74,optimize=True)
@@ -36,7 +38,7 @@ def photo(p,source,x,y,w,h):
 
 def header(doc,n,title,instruction):
     p=page(doc)
-    label(p,title,PW/2,33,20,center=True)
+    label(p,title,PW/2,33,20,GREEN,True)
     line(p,(M,43),(PW-M,43),width=.7)
     end=paragraph(p,instruction,60,11.5,17,BLACK)
     assert end<100
@@ -109,7 +111,7 @@ def build(entry):
             if j<2: label(p,char,x+27,y+62,37,PALE,True)
     # back: key, achievement, 3 stars children can colour.
     p=page(panels)
-    label(p,"我完成啦！",PW/2,33,20,center=True)
+    label(p,"我完成啦！",PW/2,33,20,GREEN,True)
     stars(p,65)
     label(p,"给自己涂上星星！",PW/2,99,12,GRAY,True)
     line(p,(M,112),(PW-M,112))
@@ -122,8 +124,8 @@ def build(entry):
     assert yy<PH-12
     # front cover
     p=page(panels)
-    label(p,"小小故事屋",PW/2,29,12,GRAY,True)
-    label(p,"游戏小书",PW/2,61,25,center=True)
+    label(p,"小小故事屋",PW/2,29,12,GREEN,True)
+    label(p,"游戏小书",PW/2,61,25,TERRACOTTA,True)
     title=entry.get("coverTitle",book["title"])
     label(p,title,PW/2,86,min(17,(PW-2*M)/len(title)),center=True)
     if book.get("idiom"): label(p,book["idiom"]["title"],PW/2,105,12,GRAY,True)
