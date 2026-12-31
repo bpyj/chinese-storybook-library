@@ -20,3 +20,6 @@ main{max-width:1080px;margin:0 auto;padding:30px 22px 48px}.intro h1{font:700 cl
 
 .print-book{display:flex;align-items:center;justify-content:center;min-height:44px;margin-top:8px;padding:8px 12px;border:1.5px solid #d9ceb7;border-radius:12px;background:#fffcf5;color:#6b4634;text-decoration:none;font-weight:650;text-align:center;box-sizing:border-box}.print-book:hover,.print-book:focus-visible{background:#eee8d7;border-color:#9b775a}.print-book:focus-visible{outline:2px solid #9b775a;outline-offset:2px}
 
+
+.print-activity{color:#4f6944;background:#f5f7ec;border-color:#bdc9ab}.print-activity:hover,.print-activity:focus-visible{background:#e4ebd8;border-color:#82966c}
+

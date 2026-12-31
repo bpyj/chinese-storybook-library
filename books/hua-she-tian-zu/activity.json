@@ -1,0 +1,11 @@
+{
+  "choice": [
+    {"question":"谁最先画好蛇？","options":["豆豆","小橘","慢慢"],"answer":1},
+    {"question":"真正的蛇有脚吗？","options":["有","没有"],"answer":1}
+  ],
+  "match":{"words":["给蛇加脚","开始比赛","大家庆祝"],"pictures":[1,6,3],"answers":[2,0,1]},
+  "picture":{"question":"哪张图是画蛇添足？","pictures":[3,2],"answer":0},
+  "order":{"pictures":[3,6,2],"answers":[2,3,1]},
+  "draw":"小橘画错了！请画一条没有脚的小蛇。",
+  "trace":["画","足"]
+}

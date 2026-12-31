@@ -1,0 +1,11 @@
+{
+  "choice": [
+    {"question":"慢慢是什么动物？","options":["小猫","树懒","小兔"],"answer":1},
+    {"question":"谁带来了苹果？","options":["豆豆","小雪","小熊"],"answer":0}
+  ],
+  "match": {"words":["捡苹果","一起野餐","摔倒了"],"pictures":[4,5,6],"answers":[1,2,0]},
+  "picture": {"question":"哪张图是大家一起帮忙？","pictures":[3,5],"answer":1},
+  "order":{"pictures":[6,4,5],"answers":[3,1,2]},
+  "draw":"画一个你想和朋友分享的水果。",
+  "trace":["友","果"]
+}
