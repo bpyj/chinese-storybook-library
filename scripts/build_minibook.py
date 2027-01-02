@@ -86,7 +86,7 @@ def build(entry):
         assert end-23 < PH-30, f"Text overflow on {entry['id']} page {i}"
         put(p,str(i),PW/2,PH-17,9,MUTED,True)
     p=page(panels) # Back cover
-    put(p,"小小故事屋",PW/2,32,15,GREEN,True)
+    put(p,"慢慢学堂",PW/2,32,15,GREEN,True)
     idiom=b.get("idiom")
     heading=idiom["title"] if idiom else "好朋友，互相帮助"
     put(p,heading,PW/2,68,16,INK,True)
@@ -95,7 +95,7 @@ def build(entry):
     qr(p,BASE+"reader.html?book="+quote(entry["id"]),max(162,end+9))
     put(p,"扫码听故事、玩游戏",PW/2,265,10,GREEN,True)
     p=page(panels) # Front cover
-    put(p,"小小故事屋",PW/2,30,12,GREEN,True)
+    put(p,"慢慢学堂",PW/2,30,12,GREEN,True)
     title=entry.get("coverTitle",b["title"])
     put(p,title,PW/2,60,min(21,(PW-2*M)/len(title)),INK,True)
     put(p,entry.get("coverSubtitle",entry["series"]),PW/2,82,13,MUTED,True)
@@ -114,7 +114,7 @@ def build(entry):
     for a,z in ((M,PW),(3*PW,W-M)):
         s.draw_line((a,PH),(z,PH),color=(.55,.55,.55),width=.5,dashes="[3 3] 0")
     s.draw_line((PW,PH),(3*PW,PH),color=(0,0,0),width=.8)
-    sheet.set_metadata({"title":entry["title"]+" - A4 Mini Book","subject":"Single-sided A4: fold dashed lines; cut only solid centre line","creator":"小小故事屋"})
+    sheet.set_metadata({"title":entry["title"]+" - A4 Mini Book","subject":"Single-sided A4: fold dashed lines; cut only solid centre line","creator":"慢慢学堂"})
     sheet.subset_fonts()
     target=ROOT/entry["printPdf"] if entry.get("printPdf") else data_path.parent/"mini-book.pdf"
     sheet.save(target,garbage=4,deflate=True)

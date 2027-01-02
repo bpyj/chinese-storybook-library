@@ -1,4 +1,4 @@
-# 小小故事屋 · Chinese Storybook Library
+# 慢慢学堂 · Manman's Learning World
 
 A static simplified-Chinese reading library for children, based on the existing storybook reader. No backend or package installation required.
 

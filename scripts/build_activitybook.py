@@ -124,7 +124,7 @@ def build(entry):
     assert yy<PH-12
     # front cover
     p=page(panels)
-    label(p,"小小故事屋",PW/2,29,12,GREEN,True)
+    label(p,"慢慢学堂",PW/2,29,12,GREEN,True)
     label(p,"游戏小书",PW/2,61,25,TERRACOTTA,True)
     title=entry.get("coverTitle",book["title"])
     label(p,title,PW/2,86,min(17,(PW-2*M)/len(title)),center=True)
@@ -142,7 +142,7 @@ def build(entry):
     for x,z in ((M,PW),(3*PW,W-M)):
         line(s,(x,PH),(z,PH),LINE,.5,"[3 3] 0")
     line(s,(PW,PH),(3*PW,PH),BLACK,.8)
-    sheet.set_metadata({"title":entry["title"]+" - 游戏小书","subject":"A4 single sided. Fold dashed lines; cut only the solid centre line.","creator":"小小故事屋"})
+    sheet.set_metadata({"title":entry["title"]+" - 游戏小书","subject":"A4 single sided. Fold dashed lines; cut only the solid centre line.","creator":"慢慢学堂"})
     sheet.subset_fonts()
     path=ROOT/entry.get("activityPdf",str((folder/"activity-book.pdf").relative_to(ROOT)))
     sheet.save(path,garbage=4,deflate=True)
